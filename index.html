@@ -67,7 +67,7 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-weight:70
 @media(max-width:640px){.rows>div{grid-template-columns:minmax(0,1fr)}}
 #elist>div+div,#pubs li+li{margin-top:22px}#pubs{list-style:none;padding:0;margin:0}#pubs b{display:block;font-size:18px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:20px}
-@media(min-width:900px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:900px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .tiles>div{background:var(--tint);border-radius:6px;padding:22px}.tiles p{margin-top:8px}
 #contact>div{background:var(--tint);border-radius:6px;padding:28px}#contact .btns{margin-top:18px}
 footer{border-top:1px solid var(--line);background:var(--tint)}footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;padding-block:22px}
@@ -95,7 +95,7 @@ const ME = {
   role: "Business Analyst in data, BI and financial analytics",
   place: "iFarmer, Bangladesh",
   tagline: "Business Analyst",
-  bio: "I turn messy supply chain and finance data into clear models, dashboards and forecasts that people can act on. I work with Python, SQL and BI tools, and hold an MSc in Business Intelligence and Digital Marketing from Brunel University London.",
+  bio: "I turn messy supply chain and finance data into clear models, dashboards and forecasts that people can act on. I have worked in Dhaka and London across agriculture, retail research and education, using Python, SQL and BI tools. I hold an MSc in Business Intelligence and Digital Marketing from Brunel University London.",
   photo: "photo.jpg",   // keep this picture in the same folder as this file
   email: "bushratanannumjoty@gmail.com",
   cv: "",            // e.g. "cv.pdf"
@@ -114,8 +114,8 @@ const ME = {
   ],
   experience: [
     { when: "Jan 2026 to now", title: "Business Analyst", where: "iFarmer, Bangladesh", points: ["Lead business performance analysis across procurement, finance and operations.", "Develop dashboards and KPI reporting in Looker Studio.", "Build predictive models in Python for forecasting and optimization.", "Support budgeting, forecasting and unit economics analysis.", "Automate manual supply chain processes to make reporting faster."] },
-    { when: "Jan to Feb 2025", title: "Junior Data Analyst", where: "IT Europa and Media Intelligence, London", points: ["Researched IT companies and wrote structured business intelligence reports.", "Cleaned, transformed and classified data, and maintained contact datasets."] },
-    { when: "Mar 2024 to Jan 2025", title: "Market Research Analyst", where: "Circana, London", points: ["Analyzed retail and consumer behavior data to identify market trends.", "Reported on product performance and how well promotions worked."] },
+    { when: "Jan to Feb 2025", title: "Junior Data Analyst", where: "IT Europa and Media Intelligence, London", points: ["Researched IT companies and wrote structured business intelligence reports.", "Cleaned, transformed and classified data, and maintained contact datasets.", "Supported market intelligence and lead generation."] },
+    { when: "Mar 2024 to Jan 2025", title: "Market Research Analyst", where: "Circana, London", points: ["Analyzed retail and consumer behavior data to identify market trends.", "Reported on product performance and how well promotions worked.", "Turned findings into insights that supported business decisions."] },
     { when: "Apr to Dec 2024", title: "Research Assistant", where: "Brunel University London, multiple projects", points: ["Collected and analyzed qualitative and quantitative data.", "Supported interviews, field research, literature reviews and reporting."] },
     { when: "May to Sep 2023", title: "Marketing Executive and IELTS Instructor", where: "Meiji Education, Dhaka", points: [] },
     { when: "Sep 2022 to Apr 2023", title: "Operations Analyst", where: "Nurani Trading Corporation, Dhaka", points: ["Analyzed operational data and supported procurement.", "Assisted with budgeting and resource allocation, and improved project tracking."] }
@@ -130,9 +130,11 @@ const ME = {
   // { title: "Paper title", info: "Authors, journal, year", url: "" },
   publications: [],
   skills: [
-    { title: "Business and finance", text: "Budgeting, forecasting, scenario analysis, financial modeling, unit economics, KPI design and requirements gathering." },
+    { title: "Business and finance", text: "Budgeting, forecasting, scenario analysis, financial modeling, unit economics, cost optimization and KPI design." },
+    { title: "Working with teams", text: "Requirements gathering, stakeholder management, cross-functional coordination, interviews and field research." },
     { title: "Data and modeling", text: "Python, SQL, T-SQL, star schemas, machine learning, process automation, SPSS and STATA." },
-    { title: "Dashboards", text: "Looker Studio, Power BI, Tableau, Excel, Power Query, Google Sheets and Streamlit." },
+    { title: "Dashboards and BI", text: "Looker Studio, Power BI, Tableau, Excel, Power Query, Google Sheets and Streamlit." },
+    { title: "Research", text: "Market research, consumer behavior analysis, qualitative and quantitative studies, and literature reviews." },
     { title: "Languages", text: "Bangla (native), English (fluent) and German (beginner)." }
   ],
   // teaching and awards use the same shape as experience
