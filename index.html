@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bushra Tanannum</title>
-<meta name="claude:search" content="Personal portfolio website of Bushra Tanannum, a business analyst at iFarmer. One page with a portrait, four illustrated analytics project cards, experience, education, skills and contact links. Clean white academic style with serif headings and plum accents. Also called an online CV or GitHub Pages site.">
+<meta name="claude:search" content="Personal portfolio website of Bushra Tanannum, a senior business analyst at ACI Limited. One page with a portrait, four illustrated analytics project cards, experience, education, a thesis, skills and contact links. Clean white academic style with serif headings and plum accents. Also called an online CV or GitHub Pages site.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap">
 <style>
 :root{--ink:#221a28;--soft:#625a69;--line:#ded9e2;--accent:#5b2075;--tint:#f8f5fa}
@@ -74,7 +74,7 @@ footer{border-top:1px solid var(--line);background:var(--tint)}footer .wrap{disp
 </style>
 <section id="experience"><h2>Professional experience</h2><div class="rows" id="xlist"></div></section>
 <section id="education"><h2>Education</h2><div id="elist"></div></section>
-<section id="publications"><h2>Publications</h2><ul id="pubs"></ul></section>
+<section id="publications"><h2>Published thesis</h2><ul id="pubs"></ul></section>
 <section id="skills"><h2>Technical expertise</h2><div class="tiles" id="slist"></div></section>
 <section id="teaching"><h2>Teaching and mentoring</h2><div class="rows" id="tlist"></div></section>
 <section id="awards"><h2>Honors and awards</h2><div class="rows" id="alist"></div></section>
@@ -92,10 +92,10 @@ footer{border-top:1px solid var(--line);background:var(--tint)}footer .wrap{disp
    ============================================================ */
 const ME = {
   name: "Bushra Tanannum",
-  role: "Business Analyst in data, BI and financial analytics",
-  place: "iFarmer, Bangladesh",
-  tagline: "Business Analyst",
-  bio: "I turn messy supply chain and finance data into clear models, dashboards and forecasts that people can act on. I have worked in Dhaka and London across agriculture, retail research and education, using Python, SQL and BI tools. I hold an MSc in Business Intelligence and Digital Marketing from Brunel University London.",
+  role: "Senior Business Analyst in data, BI and financial analytics",
+  place: "ACI Limited, Dhaka, Bangladesh",
+  tagline: "Senior Business Analyst",
+  bio: "I turn messy supply chain and finance data into clear models, dashboards and forecasts that people can act on. I work in Finance and Planning at ACI Limited, after building analytics for iFarmer's supply chain, and earlier worked in market research and data in London. I hold an MSc in Business Intelligence and Digital Marketing from Brunel University London.",
   photo: "photo.jpg",   // keep this picture in the same folder as this file
   email: "bushratanannumjoty@gmail.com",
   cv: "",            // e.g. "cv.pdf"
@@ -109,16 +109,18 @@ const ME = {
   projects: [
     { title: "Supplier health scoring", art: "schema", summary: "A SQL Server star schema and Power BI dashboard that show which suppliers are at risk.", more: "The supply chain team worked from one Excel export with duplicate suppliers and missing keys. I cleaned it into three dimension tables and a fact table, checked for duplicates and unmatched buyers, then built views for delivery rate, gross profit and order status. Tools: T-SQL, Power BI.", url: "" },
     { title: "Profit and loss model", art: "profit", summary: "A web app that turns transaction and finance files into profit and loss by buyer, with forecasts.", more: "It checks uploaded files, calculates profit and loss from single transactions up to monthly summaries, and allocates finance costs to each buyer and month. It then projects the next period from past results. Tools: Python, Streamlit, pandas, scikit-learn, Plotly. The public version uses invented demo data.", url: "https://github.com/bushra0007/pnl-dashboard-demo" },
-    { title: "Crop market analysis", art: "crop", summary: "A web app for judging which crops are worth selling to institutional buyers in Bangladesh.", more: "Choose a crop and district, and it gathers information from government, news and global sources. It then sets out a scored SWOT analysis, prices along the supply chain and a profit projection. Tools: Python, Streamlit, Beautiful Soup, Plotly.", url: "https://github.com/bushra0007/ifarmer-market-analysis" },
+    { title: "Crop market analysis", art: "crop", summary: "A web app for judging which crops are worth selling to institutional buyers in Bangladesh.", more: "It covers 27 farm products. Choose a crop and district, and it gathers information from government, news and global sources. It then sets out a scored SWOT analysis, prices along the supply chain and a profit projection. Tools: Python, Streamlit, Beautiful Soup, Plotly.", url: "https://github.com/bushra0007/ifarmer-market-analysis" },
     { title: "Supply chain dashboard", art: "dash", summary: "An interactive Looker Studio dashboard for supply chain reporting.", more: "Tools: Looker Studio, Google Sheets, Excel, SQL, Power Query.", url: "https://github.com/bushra0007/lookerstudio-SupplyChain-dashboard" }
   ],
   experience: [
-    { when: "Jan 2026 to now", title: "Business Analyst", where: "iFarmer, Bangladesh", points: ["Lead business performance analysis across procurement, finance and operations.", "Develop dashboards and KPI reporting in Looker Studio.", "Build predictive models in Python for forecasting and optimization.", "Support budgeting, forecasting and unit economics analysis.", "Automate manual supply chain processes to make reporting faster."] },
+    { when: "Sep 2026 to now", title: "Senior Business Analyst", where: "ACI Limited, Dhaka", points: ["Work in the Finance and Planning department."] },
+    { when: "Jan to Sep 2026", title: "Business Analyst, supply chain", where: "iFarmer, Dhaka", points: ["Built forecasting models for demand, inventory, working capital and procurement.", "Designed dashboards, KPI scorecards and executive reports on procurement, suppliers, inventory and cash conversion.", "Built supplier and buyer scoring, profitability models and cash flow analysis.", "Researched commodity prices, competitors and buyer trends to guide purchasing.", "Worked directly with senior leadership, including the VP of Supply Chain, on commercial planning and investment decisions.", "Automated reporting with Google Sheets, SQL, Power BI and AI-assisted workflows, reducing manual work."] },
     { when: "Jan to Feb 2025", title: "Junior Data Analyst", where: "IT Europa and Media Intelligence, London", points: ["Researched IT companies and wrote structured business intelligence reports.", "Cleaned, transformed and classified data, and maintained contact datasets.", "Supported market intelligence and lead generation."] },
     { when: "Mar 2024 to Jan 2025", title: "Market Research Analyst", where: "Circana, London", points: ["Analyzed retail and consumer behavior data to identify market trends.", "Reported on product performance and how well promotions worked.", "Turned findings into insights that supported business decisions."] },
     { when: "Apr to Dec 2024", title: "Research Assistant", where: "Brunel University London, multiple projects", points: ["Collected and analyzed qualitative and quantitative data.", "Supported interviews, field research, literature reviews and reporting."] },
     { when: "May to Sep 2023", title: "Marketing Executive and IELTS Instructor", where: "Meiji Education, Dhaka", points: [] },
-    { when: "Sep 2022 to Apr 2023", title: "Operations Analyst", where: "Nurani Trading Corporation, Dhaka", points: ["Analyzed operational data and supported procurement.", "Assisted with budgeting and resource allocation, and improved project tracking."] }
+    { when: "Sep 2022 to Apr 2023", title: "Operations Analyst", where: "Nurani Trading Corporation, Dhaka", points: ["Analyzed operational data and supported procurement.", "Assisted with budgeting and resource allocation, and improved project tracking."] },
+    { when: "Dec 2017 to Mar 2018", title: "Intern", where: "Uttara Bank Limited, Dhaka", points: [] }
   ],
   // To show education, add lines like this between the brackets:
   // { when: "Year", title: "Degree and subject", where: "University", points: [] },
@@ -128,7 +130,9 @@ const ME = {
     { when: "2014 to 2018", title: "BBA in Banking and Insurance", where: "University of Dhaka", points: [] }
   ],
   // { title: "Paper title", info: "Authors, journal, year", url: "" },
-  publications: [],
+  publications: [
+    { title: "Online Business Education During Crisis in Developed and Emerging Countries: A Comparative Study Between Linköping University and University of Dhaka", info: "Master's thesis, Linköping University, 2022. Based on 25 interviews with business teachers and students in Sweden and Bangladesh.", url: "https://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Aliu%3Adiva-186593" }
+  ],
   skills: [
     { title: "Business and finance", text: "Budgeting, forecasting, scenario analysis, financial modeling, unit economics, cost optimization and KPI design." },
     { title: "Working with teams", text: "Requirements gathering, stakeholder management, cross-functional coordination, interviews and field research." },
@@ -176,9 +180,9 @@ $("xlist").innerHTML = rows(ME.experience); $("tlist").innerHTML = rows(ME.teach
 $("elist").innerHTML = ME.education.map(r => `<div><h3>${e(r.title)} · ${e(r.when)}</h3><p class="soft">${e([r.where, ...(r.points || [])].join(". "))}</p></div>`).join("");
 $("pubs").innerHTML = ME.publications.map(p => `<li><b>${p.url ? link(p.url, e(p.title)) : e(p.title)}</b><span class="soft">${e(p.info)}</span></li>`).join("");
 $("slist").innerHTML = ME.skills.map(s => `<div><h3>${e(s.title)}</h3><p>${e(s.text)}</p></div>`).join("");
-const secs = ["milestones", "projects", "experience", "education", "publications", "skills", "teaching", "awards"];
+const secs = ["milestones", "projects", "experience", "education", "publications", "skills", "teaching", "awards"], label = { publications: "Thesis" };
 for (const s of secs) $(s).hidden = !ME[s].length;
-$("nav").innerHTML = ["home", ...secs.filter(s => ME[s].length), "contact"].map(s => `<a href="#${s}">${s[0].toUpperCase() + s.slice(1)}</a>`).join("");
+$("nav").innerHTML = ["home", ...secs.filter(s => ME[s].length), "contact"].map(s => `<a href="#${s}">${label[s] || s[0].toUpperCase() + s.slice(1)}</a>`).join("");
 const go = d => $("strip").scrollBy({ left: d * $("strip").clientWidth, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
 $("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
 $("strip").onkeydown = k => { const d = { ArrowLeft: -1, ArrowRight: 1 }[k.key]; if (d) { k.preventDefault(); go(d); } };
