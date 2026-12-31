@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bushra Tanannum</title>
+<meta name="claude:search" content="Personal portfolio website of Bushra Tanannum, a business analyst at iFarmer. One page with a portrait, four illustrated analytics project cards, experience, education, skills and contact links. Clean white academic style with serif headings and plum accents. Also called an online CV or GitHub Pages site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap">
+<style>
+:root{--ink:#221a28;--soft:#625a69;--line:#ded9e2;--accent:#5b2075;--tint:#f8f5fa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:700}
+h2{font-size:clamp(27px,3.4vw,34px);margin-bottom:28px}h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent);margin-top:12px}
+h3{font-size:19px}p{margin:0;max-width:70ch}ul{margin:8px 0 0;padding-left:1.15em}li+li{margin-top:3px}
+img,svg{display:block;max-width:100%}a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible,#strip:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.soft{color:var(--soft)}[hidden]{display:none!important}
+.wrap{max-width:1040px;margin:auto;padding-inline:max(4vw,16px)}
+main section{padding-block:clamp(38px,5vw,60px);border-top:1px solid var(--line)}main section:first-child{border:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid var(--accent);border-radius:5px;background:#fff;color:var(--accent);font:700 16px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--accent);color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px;padding-block:10px}
+#brand{border-left:4px solid var(--accent);padding-left:13px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.35}
+#brand b{display:block;font:700 23px/1.15 "Source Serif 4",Georgia,serif}
+nav{display:flex;overflow-x:auto}nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:11px 9px}nav a:hover{color:var(--accent)}
+#home>div{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+h1{font-size:clamp(42px,6.4vw,64px);letter-spacing:-.02em;line-height:1.02}
+#role{font-weight:700;font-size:23px;line-height:1.3;margin-top:18px}
+#bio{font-size:18px;margin:22px 0 26px;padding-top:22px;position:relative}#bio::before{content:"";position:absolute;top:0;left:0;width:52px;height:4px;background:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:12px}.links a{padding:8px 0;overflow-wrap:anywhere}
+#me{width:308px;aspect-ratio:1;object-fit:cover;justify-self:end}
+@media(max-width:640px){header{position:static}#home>div{grid-template-columns:minmax(0,1fr)}#me{width:200px;order:-1;justify-self:start}}
+</style>
+<header><div class="wrap"><a id="brand" href="#home"><b id="bname"></b><span id="btag"></span></a><nav id="nav" aria-label="Main"></nav></div></header>
+<main class="wrap">
+<section id="home"><div><div>
+  <h1 id="name"></h1><p id="role"></p><p id="place" class="soft"></p><p id="bio"></p>
+  <div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" id="cvbtn" href="#contact">Contact me</a></div>
+  <div class="links" id="links"></div>
+</div><img id="me" hidden></div></section>
+
+<style>
+#strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+#strip article{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));border:1px solid var(--line);border-radius:6px;overflow:hidden}
+#strip img{width:100%;height:100%;max-height:380px;object-fit:cover}#strip article>div{padding:28px;align-self:center}#strip p{margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:24px}
+.cards article{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.cards svg,.cards img{width:100%;aspect-ratio:2;object-fit:cover}
+.cards article>div{padding:20px 22px 12px}.cards h3{font-size:21px;margin-bottom:8px}
+details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-weight:700;padding:9px 0}details p{padding-bottom:10px}
+</style>
+<section id="milestones"><h2>Conferences, workshops and milestones</h2><div id="strip" tabindex="0" role="region" aria-label="Milestones, scrolls sideways"></div><div class="btns"><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button></div></section>
+<section id="projects"><h2>Projects</h2><div class="cards" id="plist"></div></section>
+
+<style>
+.rows>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);gap:4px 32px}.rows>div+div{margin-top:26px}
+.rows .when{color:var(--accent);font-weight:700;display:block}
+@media(max-width:640px){.rows>div{grid-template-columns:minmax(0,1fr)}}
+#elist>div+div,#pubs li+li{margin-top:22px}#pubs{list-style:none;padding:0;margin:0}#pubs b{display:block;font-size:18px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:20px}
+@media(min-width:900px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tiles>div{background:var(--tint);border-radius:6px;padding:22px}.tiles p{margin-top:8px}
+#contact>div{background:var(--tint);border-radius:6px;padding:28px}#contact .btns{margin-top:18px}
+footer{border-top:1px solid var(--line);background:var(--tint)}footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;padding-block:22px}
+</style>
+<section id="experience"><h2>Professional experience</h2><div class="rows" id="xlist"></div></section>
+<section id="education"><h2>Education</h2><div id="elist"></div></section>
+<section id="publications"><h2>Publications</h2><ul id="pubs"></ul></section>
+<section id="skills"><h2>Technical expertise</h2><div class="tiles" id="slist"></div></section>
+<section id="teaching"><h2>Teaching and mentoring</h2><div class="rows" id="tlist"></div></section>
+<section id="awards"><h2>Honors and awards</h2><div class="rows" id="alist"></div></section>
+<section id="contact"><h2>Contact</h2><div><p>For my CV or to talk about work, please email me.</p><div class="btns" id="clinks"></div></div></section>
+</main>
+<footer><div class="wrap"><span id="copy"></span><span id="fmail"></span><a href="#home">Back to top</a></div></footer>
+
+<script>
+/* ============================================================
+   EDIT ONLY THIS PART. Change the words inside the quotes.
+   - To remove a whole section, empty its list, e.g. awards: []
+   - To add an item, copy one { ... }, line and change it.
+   - Pictures: upload the file next to index.html, then write
+     its name, e.g. photo: "photo.jpg"
+   ============================================================ */
+const ME = {
+  name: "Bushra Tanannum",
+  role: "Business Analyst in data, BI and financial analytics",
+  place: "iFarmer, Bangladesh",
+  tagline: "Business Analyst",
+  bio: "I turn messy supply chain and finance data into clear models, dashboards and forecasts that people can act on. I work with Python, SQL and BI tools, and hold an MSc in Business Intelligence and Digital Marketing from Brunel University London.",
+  photo: "photo.jpg",   // keep this picture in the same folder as this file
+  email: "bushratanannumjoty@gmail.com",
+  cv: "",            // e.g. "cv.pdf"
+  links: [
+    { label: "GitHub", url: "https://github.com/bushra0007" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/bushra-tanannum007/" }
+  ],
+  // To show milestones, add lines like this between the brackets:
+  // { title: "Event", when: "Month and year", text: "One sentence.", image: "event.jpg" },
+  milestones: [],
+  projects: [
+    { title: "Supplier health scoring", art: "schema", summary: "A SQL Server star schema and Power BI dashboard that show which suppliers are at risk.", more: "The supply chain team worked from one Excel export with duplicate suppliers and missing keys. I cleaned it into three dimension tables and a fact table, checked for duplicates and unmatched buyers, then built views for delivery rate, gross profit and order status. Tools: T-SQL, Power BI.", url: "" },
+    { title: "Profit and loss model", art: "profit", summary: "A web app that turns transaction and finance files into profit and loss by buyer, with forecasts.", more: "It checks uploaded files, calculates profit and loss from single transactions up to monthly summaries, and allocates finance costs to each buyer and month. It then projects the next period from past results. Tools: Python, Streamlit, pandas, scikit-learn, Plotly. The public version uses invented demo data.", url: "https://github.com/bushra0007/pnl-dashboard-demo" },
+    { title: "Crop market analysis", art: "crop", summary: "A web app for judging which crops are worth selling to institutional buyers in Bangladesh.", more: "Choose a crop and district, and it gathers information from government, news and global sources. It then sets out a scored SWOT analysis, prices along the supply chain and a profit projection. Tools: Python, Streamlit, Beautiful Soup, Plotly.", url: "https://github.com/bushra0007/ifarmer-market-analysis" },
+    { title: "Supply chain dashboard", art: "dash", summary: "An interactive Looker Studio dashboard for supply chain reporting.", more: "Tools: Looker Studio, Google Sheets, Excel, SQL, Power Query.", url: "https://github.com/bushra0007/lookerstudio-SupplyChain-dashboard" }
+  ],
+  experience: [
+    { when: "Jan 2026 to now", title: "Business Analyst", where: "iFarmer, Bangladesh", points: ["Lead business performance analysis across procurement, finance and operations.", "Develop dashboards and KPI reporting in Looker Studio.", "Build predictive models in Python for forecasting and optimization.", "Support budgeting, forecasting and unit economics analysis.", "Automate manual supply chain processes to make reporting faster."] },
+    { when: "Jan to Feb 2025", title: "Junior Data Analyst", where: "IT Europa and Media Intelligence, London", points: ["Researched IT companies and wrote structured business intelligence reports.", "Cleaned, transformed and classified data, and maintained contact datasets."] },
+    { when: "Mar 2024 to Jan 2025", title: "Market Research Analyst", where: "Circana, London", points: ["Analyzed retail and consumer behavior data to identify market trends.", "Reported on product performance and how well promotions worked."] },
+    { when: "Apr to Dec 2024", title: "Research Assistant", where: "Brunel University London, multiple projects", points: ["Collected and analyzed qualitative and quantitative data.", "Supported interviews, field research, literature reviews and reporting."] },
+    { when: "May to Sep 2023", title: "Marketing Executive and IELTS Instructor", where: "Meiji Education, Dhaka", points: [] },
+    { when: "Sep 2022 to Apr 2023", title: "Operations Analyst", where: "Nurani Trading Corporation, Dhaka", points: ["Analyzed operational data and supported procurement.", "Assisted with budgeting and resource allocation, and improved project tracking."] }
+  ],
+  // To show education, add lines like this between the brackets:
+  // { when: "Year", title: "Degree and subject", where: "University", points: [] },
+  education: [
+    { when: "2024 to 2025", title: "MSc Business Intelligence and Digital Marketing", where: "Brunel University London", points: ["Graduated with distinction."] },
+    { when: "2019 to 2022", title: "MSc Strategy and Management in International Organizations", where: "Linköping University, Sweden", points: [] },
+    { when: "2014 to 2018", title: "BBA in Banking and Insurance", where: "University of Dhaka", points: [] }
+  ],
+  // { title: "Paper title", info: "Authors, journal, year", url: "" },
+  publications: [],
+  skills: [
+    { title: "Business and finance", text: "Budgeting, forecasting, scenario analysis, financial modeling, unit economics, KPI design and requirements gathering." },
+    { title: "Data and modeling", text: "Python, SQL, T-SQL, star schemas, machine learning, process automation, SPSS and STATA." },
+    { title: "Dashboards", text: "Looker Studio, Power BI, Tableau, Excel, Power Query, Google Sheets and Streamlit." },
+    { title: "Languages", text: "Bangla (native), English (fluent) and German (beginner)." }
+  ],
+  // teaching and awards use the same shape as experience
+  teaching: [],
+  awards: []
+};
+/* ================== END OF THE PART TO EDIT ================== */
+
+{
+const $ = i => document.getElementById(i);
+const e = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const link = (u, t, c = "") => u ? `<a href="${e(u)}"${c ? ` class="${c}"` : ""}>${t}</a>` : "";
+for (const k of ["name", "role", "place", "bio"]) $(k).textContent = ME[k];
+$("bname").textContent = ME.name; $("btag").textContent = ME.tagline; document.title = ME.name;
+if (ME.photo) { $("me").src = ME.photo; $("me").alt = "Portrait of " + ME.name; $("me").hidden = false; $("me").onerror = () => { $("me").hidden = true; }; }
+if (ME.cv) { $("cvbtn").href = ME.cv; $("cvbtn").textContent = "Curriculum vitae"; }
+const mail = ME.email ? "mailto:" + ME.email : "";
+$("links").innerHTML = ME.links.map(l => link(l.url, e(l.label))).join("") + link(mail, e(ME.email));
+$("clinks").innerHTML = link(mail, "Email me", "btn main") + ME.links.map(l => link(l.url, e(l.label), "btn")).join("");
+$("fmail").innerHTML = link(mail, e(ME.email));
+$("copy").textContent = "© " + new Date().getFullYear() + " " + ME.name;
+
+// Card pictures
+const box = (x, y, c, n) => `<g transform="translate(${x} ${y})"><path fill="#cfc3d8" d="M5 6h104v68H5z"/><path fill="#fff" d="M0 0h104v68H0z"/><path fill="${c}" d="M0 0h104v18H0z"/><path stroke="#b9acc4" stroke-width="4" d="M12 32h${n}M12 44h64M12 56h48"/></g>`;
+const stack = (x, h) => `<path fill="#b98a2a" opacity=".3" d="M${x} 214h76l22 8H${x + 18}z"/><path fill="#e7b540" d="M${x} 214v-${h}q24-14 48 0v${h}z"/><path fill="#c48f2a" d="M${x + 32} 214v-${h + 6}q10 0 16 6v${h}z"/>` + Array.from({ length: Math.floor(h / 22) }, (_, i) => `<path stroke="#a06f1c" stroke-width="2" fill="none" d="M${x} ${200 - i * 22}q24 8 48 0"/>`).join("");
+const ear = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path stroke="#6d8a3c" stroke-width="5" fill="none" d="M0 150C0 90 6 50 26 6"/>` + Array.from({ length: 7 }, (_, i) => `<ellipse cx="${4 + i * 3 - 9}" cy="${84 - i * 13}" rx="6" ry="12" fill="#e7b540" transform="rotate(-28 ${4 + i * 3 - 9} ${84 - i * 13})"/><ellipse cx="${4 + i * 3 + 11}" cy="${80 - i * 13}" rx="6" ry="12" fill="#cf9a2e" transform="rotate(40 ${4 + i * 3 + 11} ${80 - i * 13})"/>`).join("") + `</g>`;
+const ART = {
+  schema: ["Illustration of a central table linked to three others", `<path fill="#efe8f3" d="M0 0h480v240H0z"/><path stroke="#5b2075" stroke-width="4" fill="none" d="M144 76h50M336 76h-50M240 108v44"/>` + box(40, 42, "#8a5aa3", 74) + box(336, 42, "#8a5aa3", 58) + box(188, 42, "#5b2075", 80) + box(188, 148, "#8a5aa3", 66)],
+  profit: ["Illustration of harvested grain stacked like a rising bar chart", `<path fill="#fbf1d8" d="M0 0h480v240H0z"/><circle cx="104" cy="72" r="34" fill="#f3cf74"/><path fill="#ead9ac" d="M0 206h480v34H0z"/>` + stack(90, 44) + stack(174, 80) + stack(258, 112) + stack(342, 154)],
+  crop: ["Illustration of ripe rice plants beside price tags", `<path fill="#e9f0dc" d="M0 0h480v240H0z"/><path fill="#c9d8ac" d="M0 196q240-24 480 0v44H0z"/>` + ear(70, 58, 1.05) + ear(130, 40, 1.15) + ear(196, 62, 1.02) + [[290, 50, 84], [320, 104, 62], [290, 158, 96]].map(([x, y, w]) => `<path fill="#fff" d="M${x} ${y}l16-18h128v36H${x + 16}z"/><circle cx="${x + 18}" cy="${y}" r="4" fill="#5b2075"/><path stroke="#5b2075" stroke-width="6" d="M${x + 34} ${y}h${w}"/>`).join("")],
+  dash: ["Illustration of a dashboard on a screen", `<path fill="#e6eaf4" d="M0 0h480v240H0z"/><path fill="#2f2938" d="M84 22h312v178H84zM216 200h48v18h34v8H182v-8h34z"/><path fill="#fff" d="M94 32h292v158H94z"/><path fill="#efe8f3" d="M106 44h80v36h-80zM200 44h80v36h-80zM294 44h80v36h-80z"/><path stroke="#5b2075" stroke-width="6" d="M116 62h36M210 62h48M304 62h30"/><path fill="#8a5aa3" d="M112 178v-36h18v36zM138 178v-54h18v54zM164 178v-44h18v44zM190 178v-70h18v70z"/><path stroke="#d79a26" stroke-width="5" fill="none" d="m232 164 34-22 30 12 34-40 38-10"/>`]
+};
+$("strip").innerHTML = ME.milestones.map(m => `<article>${m.image ? `<img src="${e(m.image)}" alt="${e(m.title)}">` : ""}<div><h3>${e(m.title)}</h3><p class="soft">${e(m.when)}</p><p>${e(m.text)}</p></div></article>`).join("");
+$("plist").innerHTML = ME.projects.map(p => { const a = ART[p.art];
+  return `<article>${p.image ? `<img src="${e(p.image)}" alt="${e(p.title)}">` : a ? `<svg viewBox="0 0 480 240" role="img" aria-label="${a[0]}">${a[1]}</svg>` : ""}<div><h3>${e(p.title)}</h3><p>${e(p.summary)}</p><details><summary>Explore project</summary><p>${e(p.more)}</p>${p.url ? `<p>${link(p.url, "View on GitHub")}</p>` : ""}</details></div></article>`; }).join("");
+const pts = r => r.points?.length ? `<ul>${r.points.map(x => `<li>${e(x)}</li>`).join("")}</ul>` : "";
+const rows = a => a.map(r => `<div><div><span class="soft">${e(r.where)}</span><span class="when">${e(r.when)}</span></div><div><h3>${e(r.title)}</h3>${pts(r)}</div></div>`).join("");
+$("xlist").innerHTML = rows(ME.experience); $("tlist").innerHTML = rows(ME.teaching); $("alist").innerHTML = rows(ME.awards);
+$("elist").innerHTML = ME.education.map(r => `<div><h3>${e(r.title)} · ${e(r.when)}</h3><p class="soft">${e([r.where, ...(r.points || [])].join(". "))}</p></div>`).join("");
+$("pubs").innerHTML = ME.publications.map(p => `<li><b>${p.url ? link(p.url, e(p.title)) : e(p.title)}</b><span class="soft">${e(p.info)}</span></li>`).join("");
+$("slist").innerHTML = ME.skills.map(s => `<div><h3>${e(s.title)}</h3><p>${e(s.text)}</p></div>`).join("");
+const secs = ["milestones", "projects", "experience", "education", "publications", "skills", "teaching", "awards"];
+for (const s of secs) $(s).hidden = !ME[s].length;
+$("nav").innerHTML = ["home", ...secs.filter(s => ME[s].length), "contact"].map(s => `<a href="#${s}">${s[0].toUpperCase() + s.slice(1)}</a>`).join("");
+const go = d => $("strip").scrollBy({ left: d * $("strip").clientWidth, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+$("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
+$("strip").onkeydown = k => { const d = { ArrowLeft: -1, ArrowRight: 1 }[k.key]; if (d) { k.preventDefault(); go(d); } };
+}
+</script>
+</body>
+</html>
